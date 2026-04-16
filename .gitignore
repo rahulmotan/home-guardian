@@ -29,8 +29,8 @@ go.work.sum
 .out/
 
 # Editor/IDE
-# .idea/
-# .vscode/
+.idea/
+.vscode/
 
 # codex
 .codex

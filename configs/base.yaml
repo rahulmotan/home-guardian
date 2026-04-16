@@ -1,0 +1,9 @@
+server:
+  host: "127.0.0.1"
+  port: 1053
+
+dns:
+  upstream: "10.255.255.254.53"
+
+logging:
+  level: "debug"
